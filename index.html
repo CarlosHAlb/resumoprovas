@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Cola de Química</title>
+    <div class="navegacao">
+        <a href="matematica.html" class="botao">Ir para Matemática</a>
+        <a href="filosofia.html" class="botao">Ir para Filosofia</a>
+    </div>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Cola de Química</h1>
+        <p>Resumo prático — Lei de Henry, NOX e Agente Oxidante/Redutor</p>
+    </header>
+
+    <main>
+        <section class="topico">
+            <h2>1. Lei de Henry</h2>
+            <div class="imagem">
+                <img src="henri.png" alt="Ilustração da Lei de Henry">
+            </div>
+            <p>A <strong>Lei de Henry</strong> relaciona a pressão de um gás com sua solubilidade em um líquido.</p>
+            <p><strong>Enunciado:</strong> A quantidade de gás dissolvido em um líquido é diretamente proporcional à pressão exercida por esse gás sobre o líquido.</p>
+            <div class="caixa-exemplo">
+                <strong>Fórmula:</strong> C = k · P<br>
+                Onde:<br>
+                C -> concentração do gás dissolvido<br>
+                k -> constante de proporcionalidade<br>
+                P -> pressão parcial do gás
+            </div>
+            <p><strong>Exemplo:</strong> Quanto maior a pressão do CO₂ em uma garrafa de refrigerante, mais gás fica dissolvido no líquido.</p>
+        </section>
+
+        <section class="topico">
+            <h2>2. Cálculo do NOX</h2>
+            <div class="imagem">
+                <img src="NOX.png" alt="Representação de oxidação e redução">
+            </div>
+            <p>O <strong>Número de Oxidação (NOX)</strong> mostra a carga elétrica aparente de um átomo em uma molécula ou íon.</p>
+            <ul>
+                <li>Substância simples -> NOX = 0</li>
+                <li>Íon -> NOX = carga do íon</li>
+                <li>H -> +1 (exceto em hidretos metálicos: -1)</li>
+                <li>O -> -2 (exceto em peróxidos: -1)</li>
+            </ul>
+            <div class="caixa-exemplo">
+                <strong>Exemplo:</strong><br>
+                Na₂SO₄ -> (2 × +1) + x + (4 × -2) = 0<br>
+                2 + x - 8 = 0 -> x = +6<br>
+                O enxofre (S) tem NOX = +6.
+            </div>
+        </section>
+
+        <section class="topico">
+            <h2>3. Agente Oxidante e Redutor</h2>
+            <div class="imagem">
+                <img src="agente.png" alt="Processo de oxirredução">
+            </div>
+            <p>Em uma reação de <strong>oxirredução</strong>, há transferência de elétrons entre substâncias químicas.</p>
+            <div class="caixa-exemplo">
+                <strong>Oxidação:</strong> perda de elétrons -> aumento do NOX<br>
+                <strong>Redução:</strong> ganho de elétrons -> diminuição do NOX
+            </div>
+            <p><strong>Agente Oxidante:</strong> provoca a oxidação de outro e sofre redução.</p>
+            <p><strong>Agente Redutor:</strong> provoca a redução de outro e sofre oxidação.</p>
+            <div class="caixa-exemplo">
+                <strong>Exemplo:</strong><br>
+                Zn + Cu²⁺ -> Zn²⁺ + Cu<br>
+                Zn é o agente redutor (sofre oxidação)<br>
+                Cu²⁺ é o agente oxidante (sofre redução)
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>

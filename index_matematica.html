@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Cola de Matemática</title>
+<footer>
+    <br>
+    <a href="quimica.html" class="botao">Ir para Química</a>
+    <a href="filosofia.html" class="botao">Ir para Filosofia</a>
+</footer>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Cola de Matemática</h1>
+
+    <div class="secao">
+        <h2>1. Análise Combinatória</h2>
+        <p>A <strong>Análise Combinatória</strong> estuda as diferentes maneiras de organizar, agrupar ou escolher elementos de um conjunto.</p>
+        <p><strong>Principais casos:</strong></p>
+        <ul>
+            <li><strong>Fatorial:</strong> n! = n × (n−1) × (n−2) × ... × 1</li>
+            <li><strong>Permutação simples:</strong> P<sub>n</sub> = n!</li>
+            <li><strong>Arranjo:</strong> A<sub>n,p</sub> = n! / (n−p)!</li>
+            <li><strong>Combinação:</strong> C<sub>n,p</sub> = n! / [p! × (n−p)!]</li>
+        </ul>
+        <div class="exemplo">
+            <strong>Exemplo:</strong> Quantas combinações possíveis com 5 pessoas escolhendo 2?<br>
+            C<sub>5,2</sub> = 5! / [2! × (5−2)!] = 10 combinações.
+        </div>
+        <p><strong>Dica:</strong>  
+           - Permutação → ordem importa e usa todos os elementos.<br>
+           - Arranjo → ordem importa, mas usa só parte.<br>
+           - Combinação → ordem não importa.</p>
+    </div>
+
+    <div class="secao">
+        <h2>2. Probabilidade</h2>
+        <p>A <strong>Probabilidade</strong> mede a chance de um evento acontecer, variando entre 0 e 1 (ou 0% e 100%).</p>
+        <p><strong>Fórmula básica:</strong></p>
+        <p>P(E) = número de casos favoráveis / número de casos possíveis</p>
+        <div class="exemplo">
+            <strong>Exemplo:</strong> Ao lançar um dado, qual a probabilidade de sair um número par?<br>
+            Casos favoráveis = 3 (2, 4, 6) — Casos possíveis = 6<br>
+            P(E) = 3/6 = 1/2 = 0,5 = 50%
+        </div>
+
+        <h3>Probabilidade Condicional</h3>
+        <p>Quando o resultado de um evento depende de outro:</p>
+        <p>P(A | B) = P(A ∩ B) / P(B)</p>
+        <div class="exemplo">
+            <strong>Exemplo:</strong>  
+            A = “tirar carta vermelha” → 26/52  
+            B = “tirar carta de copas” → 13/52  
+            P(A | B) = (13/52) / (26/52) = 1/2
+        </div>
+
+        <h3>Eventos Independentes</h3>
+        <p>Quando um evento não interfere no outro:</p>
+        <p>P(A ∩ B) = P(A) × P(B)</p>
+
+        <h3>Complementar</h3>
+        <p>O oposto de um evento A é o evento <strong>não A</strong>:</p>
+        <p>P(não A) = 1 − P(A)</p>
+    </div>
+
+    <div class="secao">
+        <h2>3. Resumo Rápido</h2>
+        <ul>
+            <li><strong>Permutação:</strong> todos os elementos, ordem importa → P<sub>n</sub> = n!</li>
+            <li><strong>Arranjo:</strong> parte dos elementos, ordem importa → A<sub>n,p</sub> = n! / (n−p)!</li>
+            <li><strong>Combinação:</strong> parte dos elementos, ordem não importa → C<sub>n,p</sub> = n! / [p! × (n−p)!]</li>
+            <li><strong>Probabilidade:</strong> P(E) = casos favoráveis / casos possíveis</li>
+            <li><strong>Soma dos eventos complementares:</strong> P(A) + P(não A) = 1</li>
+        </ul>
+    </div>
+
+</body>
+</html>
+
